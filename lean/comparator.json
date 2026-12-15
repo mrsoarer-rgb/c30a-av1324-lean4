@@ -1,0 +1,23 @@
+{
+  "challenge_module": "PalomarChallenge",
+  "solution_module": "PalomarSolution",
+  "theorem_names": [
+    "C30aBoundsCore.seventh_moment_holder_exponents",
+    "C30aBoundsCore.gu_sec14_global_discriminant_identity",
+    "C30aBoundsCore.gu_sec14_discriminant_pos",
+    "C30aBoundsCore.secant_domination_left",
+    "C30aBoundsCore.secant_domination_right",
+    "C30aBoundsCore.PlaneForest.countD0_eq_one_add_nonLeaves",
+    "C30aBoundsCore.ub_domino_singularity_bound",
+    "C30aBoundsCore.ub_final_power_inequality",
+    "C30aBoundsCore.lb_phi2_and_harris_convergence",
+    "C30aBoundsCore.lb_aux_points_and_tail_contraction",
+    "C30aBoundsCore.lb_four_exponentials_and_final_margin"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

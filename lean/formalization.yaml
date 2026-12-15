@@ -1,0 +1,130 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# SPDX-License-Identifier: Apache-2.0
+version: v0.4
+project:
+  name: 'Double-Sided Exact Rational Bounds for the Stanley-Wilf Limit of 1324-Avoiding Permutations (C_30a)'
+  description: 'Standalone zero-Mathlib Lean 4.35.0 formalization of the algebraic, inductive, and exact rational core of the double-sided Stanley-Wilf limit bounds 21451/2000 = 10.7255 <= C_30a < 64657/5000 = 12.9314 for Av(1324). Covers the seventh-moment Holder exponent identity, the global discriminant identity and strict positivity for Gu Sec. 14, universal pure-rational secant domination (both sides), the plane-forest non-leaf identity N_0(T) = 1 + a(T), the upper-bound domino singularity bound and exact integer power inequality M^12 K^14 < (64657/5000)^13, and the lower-bound Phi_2 / Harris convergence inequalities, auxiliary-point geometric tail contraction, and 4-exponential rational log-series margin. All 11 theorems build cleanly with zero external imports, zero sorry, zero native_decide, and standard axioms only; paired with dual zero-float Python verifiers in Zenodo doi:10.5281/zenodo.25244580.'
+  authors:
+  - Reid Ryo Kawane
+  responsible_maintainers:
+  - Reid Ryo Kawane
+  license: Apache-2.0
+  orcid: 0009-0001-5616-7112
+  github: mrsoarer-rgb
+classification:
+  arxiv:
+  - math.CO
+  - cs.LO
+  msc2020:
+  - 05A05
+  - 05A16
+  - 03B35
+  - 68V15
+sources:
+- title: 'Double-Sided Exact Rational Bounds for the Stanley-Wilf Limit of 1324-Avoiding Permutations (21451/2000 <= C_30a < 64657/5000)'
+  authors:
+  - Reid Ryo Kawane
+  id: https://doi.org/10.5281/zenodo.25244580
+  type: original-proof
+  relationship: other
+  author_endorsement: participated
+  note: Original standalone zero-Mathlib Lean 4.35.0 formalization and Zenodo preprint (unrefereed); algebraic, inductive, and exact rational core theorems are Lean-checked here, while the 4,096-state Collatz-Wielandt automaton and 774 moment-LP sweeps are certified by dual zero-float Python standard-library verifiers in the companion Zenodo archive.
+- title: 'Improved bounds for the Stanley-Wilf limit of Av(1324)'
+  authors:
+  - Alex Gu
+  id: https://github.com/teorth/optimizationproblems/blob/main/constants/30a.md
+  type: other
+  relationship: background
+  author_endorsement: not-contacted
+status:
+  scope: '11 standalone zero-Mathlib Lean 4.35.0 target theorems (zero external imports, zero sorry, zero native_decide, standard axioms only; 5/11 zero-axiom) formalizing the universal algebraic, inductive, and exact rational core of 21451/2000 <= C_30a < 64657/5000. The finite 4,096-state Collatz-Wielandt automaton and 774 moment-LP certificates are checked separately by dual zero-float pure-stdlib Python verifiers in Zenodo 10.5281/zenodo.25244580.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: C30aBoundsCore.seventh_moment_holder_exponents
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.gu_sec14_global_discriminant_identity
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.gu_sec14_discriminant_pos
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.secant_domination_left
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.secant_domination_right
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.PlaneForest.countD0_eq_one_add_nonLeaves
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.ub_domino_singularity_bound
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.ub_final_power_inequality
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.lb_phi2_and_harris_convergence
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.lb_aux_points_and_tail_contraction
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms: []
+    comparator_config: comparator.json
+  - declaration: C30aBoundsCore.lb_four_exponentials_and_final_margin
+    file: PalomarSolution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: manual
+    prompting_notes: Reid Ryo Kawane directed problem selection, verification scope, adversarial tamper controls, and final audit of the formalization and companion preprint.
+  - method: agent
+    models:
+    - Gemini (Antigravity)
+    framework: Antigravity
+    tool_setup: Zero-Mathlib Lean 4.35.0, leanchecker --fresh, lake comparator, con-ron, and dual zero-float Python standard-library verifiers.
+  notes: AI-assisted research and formalization under human direction and audit; all 11 Lean 4.35.0 theorems use zero external imports, zero sorry, zero native_decide, and standard axioms only.
+review:
+  status: self-assessed
+  notes: Not externally peer reviewed. Mechanically verified locally via Lean 4.35.0, leanchecker --fresh, lake comparator, and con-ron, alongside dual zero-float Python verifiers archived at Zenodo doi:10.5281/zenodo.25244580.

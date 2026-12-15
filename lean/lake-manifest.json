@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "c30a_av1324_lean4",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
